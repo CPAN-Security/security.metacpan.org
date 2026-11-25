@@ -5,14 +5,16 @@
 
 [comment]: # (THEME = serif)
 
-[comment]: # (minScale: 0.4)
+[comment]: # (minScale: 0.3)
 [comment]: # (maxScale: 1.0)
 [comment]: # (controls: true)
 [comment]: # (width: "1440")
 [comment]: # (height: "810")
 [comment]: # (help: true)
 [comment]: # (progress: true)
-[comment]: # (controlsBackArrows: "true")
+[comment]: # (controlsBackArrows: true)
+[comment]: # (center: false)
+
 
 
 ## What is an OSS Ecosystem Steward, and can we have one?
@@ -75,7 +77,7 @@ For _manufacturers_ wishing to place their _products_ on the _European market_.
 
 ## No obligations, but many _implications_
 
-![Yes, but no.](media/cra-oss-yes-but-no.jpg)
+![Yes, but no.](media/cra-oss-yes-but-no.png)
 
 
 [comment]: # (||| data-auto-animate)
@@ -173,7 +175,7 @@ We get _our own due diligence_ expectations, by implication, on _hundreds_ or _t
 
 ## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
 
-### Accept – demonstrate the project is _intended for commercial use_
+#### **Accept** – demonstrate the project is _intended for commercial use_
 - …and take on boring, tedious compliance work
 
 
@@ -181,10 +183,10 @@ We get _our own due diligence_ expectations, by implication, on _hundreds_ or _t
 
 ## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
 
-### Accept – demonstrate the project is _intended for commercial use_
+#### **Accept** – demonstrate the project is _intended for commercial use_
 - …and take on boring, tedious compliance work
 
-### **Decline** – and risk users being forced to switch away
+#### **Decline** – and risk users being forced to switch away
 - …with security consequences for everyone
 
 
@@ -192,10 +194,10 @@ We get _our own due diligence_ expectations, by implication, on _hundreds_ or _t
 
 ## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
 
-### Accept – demonstrate the project is _intended for commercial use_
+#### **Accept** – demonstrate the project is _intended for commercial use_
 - …and take on boring, tedious compliance work
 
-### **Decline** – and risk users being forced to switch away
+#### **Decline** – and risk users being forced to switch away
 - …with security consequences for everyone
 
 Our challenge: make **realistic and fair** to accept
@@ -459,6 +461,7 @@ Goal: **no donations or public funding needed** in the long run
 - Founding members: ≥3 legal entities, in ≥2 EEA countries
   - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm & more have responded
 - Fundraising for the SCE's starting capital
+- A lot of talking!
 
 
 [comment]: # (!!! data-auto-animate)

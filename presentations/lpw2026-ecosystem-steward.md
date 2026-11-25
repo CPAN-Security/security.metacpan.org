@@ -5,14 +5,15 @@
 
 [comment]: # (THEME = serif)
 
-[comment]: # (minScale: 0.4)
+[comment]: # (minScale: 0.3)
 [comment]: # (maxScale: 1.0)
 [comment]: # (controls: true)
 [comment]: # (width: "1440")
 [comment]: # (height: "810")
 [comment]: # (help: true)
 [comment]: # (progress: true)
-[comment]: # (controlsBackArrows: "true")
+[comment]: # (controlsBackArrows: true)
+[comment]: # (center: false)
 
 
 ## What is an OSS Ecosystem Steward, and can we have one?
@@ -172,9 +173,7 @@ For _manufacturers_ wishing to place their _products_ on the _European market_.
 
 [comment]: # (!!! data-auto-animate)
 
-## Upstream implications
-
-![Yes, but no.](media/cra-oss-yes-but-no.jpg)
+![Yes, but no.](media/cra-oss-yes-but-no.png)
 
 
 [comment]: # (||| data-auto-animate)
@@ -260,7 +259,7 @@ For _manufacturers_ wishing to place their _products_ on the _European market_.
 
 ## Upstream implications
 
-…due diligence on _hundreds_ or _thousands_ of components
+We get _our own due diligence_ expectations, by implication, on _hundreds_ or _thousands_ of components
 
 
 [comment]: # (!!! data-auto-animate)
@@ -272,49 +271,43 @@ For _manufacturers_ wishing to place their _products_ on the _European market_.
 
 ## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
 
-### Accept – demonstrate the project is _intended for commercial use_
+#### **Accept** – demonstrate the project is _intended for commercial use_
 
 
 [comment]: # (||| data-auto-animate)
 
 ## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
 
-### Accept – demonstrate the project is _intended for commercial use_
-- …and take on boring, tedious compliance work
+#### **Accept** – demonstrate the project is _intended for commercial use_
+> …and take on boring, tedious compliance work
 
 
 [comment]: # (||| data-auto-animate)
 
 ## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
 
-### Accept – demonstrate the project is _intended for commercial use_
-- …and take on boring, tedious compliance work
+#### **Accept** – demonstrate the project is _intended for commercial use_
+> …and take on boring, tedious compliance work
 
-### **Decline** – and risk users being forced to switch away
-
-
-[comment]: # (||| data-auto-animate)
-
-## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
-
-### Accept – demonstrate the project is _intended for commercial use_
-- …and take on boring, tedious compliance work
-
-### **Decline** – and risk users being forced to switch away
-- …with security consequences for everyone
+#### **Decline** – and risk users being forced to switch away
 
 
 [comment]: # (||| data-auto-animate)
 
 ## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
 
-### Accept – demonstrate the project is _intended for commercial use_
-- …and take on boring, tedious compliance work
+#### **Accept** – demonstrate the project is _intended for commercial use_
+> …and take on boring, tedious compliance work
 
-### **Decline** – and risk users being forced to switch away
-- …with security consequences for everyone
+#### **Decline** – and risk users being forced to switch away
+> …with security consequences for everyone
 
-Our challenge: make accepting **realistic and fair**
+
+[comment]: # (||| data-auto-animate)
+
+## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
+
+Our challenge: make _accepting_ the **realistic and fair** option
 
 
 [comment]: # (!!! data-auto-animate)
@@ -361,7 +354,7 @@ A new legal category in the CRA ([Article 3](https://eur-lex.europa.eu/legal-con
 - …_systematically_ supporting Open Source intended for commercial use
 - …ensuring the viability of those projects
 
-Works well for a foundation with _tens or hundreds_ of projects
+Should be doable for _hundreds_ of projects, no?
 
 
 [comment]: # (!!! data-auto-animate)
@@ -411,6 +404,20 @@ Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN
 - …single point of contact for authorities, CSIRTs, manufacturers, etc.
 
 
+[comment]: # (||| data-auto-animate)
+
+## The Steward's obligations
+
+Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_24)):
+
+- …a cybersecurity policy
+- …cooperate with market surveillance authorities
+- …report actively exploited vulnerabilities and severe incidents (CSIRTs / ENISA)
+- …single point of contact for authorities, CSIRTs, manufacturers, etc.
+
+And the upstream implications!
+
+
 [comment]: # (!!! data-auto-animate)
 
 ## A Steward for CPAN is different
@@ -427,7 +434,7 @@ Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN
 
 ## A Steward for CPAN is different
 
-- _Tens of thousands_ of projects, and a long tail of transitive dependencies
+- _Tens of thousands_ of projects, with a long tail of transitive dependencies
 - No existing organisation willing and able to be the Steward
 
 
@@ -435,7 +442,7 @@ Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN
 
 ## A Steward for CPAN is different
 
-- _Tens of thousands_ of projects, and a long tail of transitive dependencies
+- _Tens of thousands_ of projects, with a long tail of transitive dependencies
 - No existing organisation willing and able to be the Steward
 - A _laissez-faire_ tradition
 
@@ -444,7 +451,7 @@ Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN
 
 ## A Steward for CPAN is different
 
-- _Tens of thousands_ of projects, and a long tail of transitive dependencies
+- _Tens of thousands_ of projects, with a long tail of transitive dependencies
 - No existing organisation willing and able to be the Steward
 - A _laissez-faire_ tradition
 - A fiercely independent culture
@@ -454,7 +461,7 @@ Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN
 
 ## A Steward for CPAN is different
 
-- _Tens of thousands_ of projects, and a long tail of transitive dependencies
+- _Tens of thousands_ of projects, with a long tail of transitive dependencies
 - No existing organisation willing and able to be the Steward
 - A _laissez-faire_ tradition
 - A fiercely independent culture
@@ -526,14 +533,14 @@ Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN
 
 [comment]: # (!!! data-auto-animate)
 
-## A **community-owned** non-profit co-operative
+### A **community-owned** non-profit co-operative
 
 Owned by those who opt in:
 
 
 [comment]: # (||| data-auto-animate)
 
-## A **community-owned** non-profit co-operative
+### A **community-owned** non-profit co-operative
 
 Owned by those who opt in:
 
@@ -542,7 +549,7 @@ Owned by those who opt in:
 
 [comment]: # (||| data-auto-animate)
 
-## A **community-owned** non-profit co-operative
+### A **community-owned** non-profit co-operative
 
 Owned by those who opt in:
 
@@ -552,7 +559,7 @@ Owned by those who opt in:
 
 [comment]: # (||| data-auto-animate)
 
-## A **community-owned** non-profit co-operative
+### A **community-owned** non-profit co-operative
 
 Owned by those who opt in:
 
@@ -563,19 +570,19 @@ Owned by those who opt in:
 
 [comment]: # (!!! data-auto-animate)
 
-## A community-owned **non-profit** co-operative
+### A community-owned **non-profit** co-operative
 
 
 [comment]: # (||| data-auto-animate)
 
-## A community-owned **non-profit** co-operative
+### A community-owned **non-profit** co-operative
 
 _Dugnad_ – helping your neighbours improve the commons
 
 
 [comment]: # (||| data-auto-animate)
 
-## A community-owned **non-profit** co-operative
+### A community-owned **non-profit** co-operative
 
 _Dugnad_ – helping your neighbours improve the commons
 
@@ -584,7 +591,7 @@ Some work is too boring to find volunteers for
 
 [comment]: # (||| data-auto-animate)
 
-## A community-owned **non-profit** co-operative
+### A community-owned **non-profit** co-operative
 
 _Dugnad_ – helping your neighbours improve the commons
 
@@ -595,7 +602,7 @@ Some work is too boring to find volunteers for
 
 [comment]: # (||| data-auto-animate)
 
-## A community-owned **non-profit** co-operative
+### A community-owned **non-profit** co-operative
 
 _Dugnad_ – helping your neighbours improve the commons
 
@@ -607,7 +614,7 @@ Some work is too boring to find volunteers for
 
 [comment]: # (||| data-auto-animate)
 
-## A community-owned **non-profit** co-operative
+### A community-owned **non-profit** co-operative
 
 _Dugnad_ – helping your neighbours improve the commons
 
@@ -620,7 +627,7 @@ Some work is too boring to find volunteers for
 
 [comment]: # (||| data-auto-animate)
 
-## A community-owned **non-profit** co-operative
+### A community-owned **non-profit** co-operative
 
 _Dugnad_ – helping your neighbours improve the commons
 
@@ -635,12 +642,12 @@ The General Assembly decides the disbursement formula
 
 [comment]: # (!!! data-auto-animate)
 
-## A community-owned non-profit **co-operative**
+### A community-owned non-profit **co-operative**
 
 
 [comment]: # (||| data-auto-animate)
 
-## A community-owned non-profit **co-operative**
+### A community-owned non-profit **co-operative**
 
 Following the seven [Rochdale Principles](https://en.wikipedia.org/wiki/Rochdale_Principles):
 
@@ -655,7 +662,7 @@ Following the seven [Rochdale Principles](https://en.wikipedia.org/wiki/Rochdale
 
 [comment]: # (||| data-auto-animate)
 
-## A community-owned non-profit **co-operative**
+### A community-owned non-profit **co-operative**
 
 Following the seven [Rochdale Principles](https://en.wikipedia.org/wiki/Rochdale_Principles):
 
@@ -1004,6 +1011,15 @@ Goal: **no donations or public funding needed** in the long run
 ## Next steps
 
 - EU Commission publishes the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) delegated act
+- Put together a business case for the co-op
+
+
+[comment]: # (||| data-auto-animate)
+
+## Next steps
+
+- EU Commission publishes the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) delegated act
+- Put together a business case for the co-op
 - Draft the SCE bylaws – legal, tax and antitrust questions
 
 
@@ -1012,6 +1028,7 @@ Goal: **no donations or public funding needed** in the long run
 ## Next steps
 
 - EU Commission publishes the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) delegated act
+- Put together a business case for the co-op
 - Draft the SCE bylaws – legal, tax and antitrust questions
 - Founding members: ≥3 legal entities, in ≥2 EEA countries
 
@@ -1021,9 +1038,10 @@ Goal: **no donations or public funding needed** in the long run
 ## Next steps
 
 - EU Commission publishes the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) delegated act
+- Put together a business case for the co-op
 - Draft the SCE bylaws – legal, tax and antitrust questions
 - Founding members: ≥3 legal entities, in ≥2 EEA countries
-  - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm, & more have responded
+  - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm, & others
 
 
 [comment]: # (||| data-auto-animate)
@@ -1031,9 +1049,10 @@ Goal: **no donations or public funding needed** in the long run
 ## Next steps
 
 - EU Commission publishes the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) delegated act
+- Put together a business case for the co-op
 - Draft the SCE bylaws – legal, tax and antitrust questions
 - Founding members: ≥3 legal entities, in ≥2 EEA countries
-  - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm & more have responded
+  - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm & others
 
 
 [comment]: # (||| data-auto-animate)
@@ -1041,10 +1060,24 @@ Goal: **no donations or public funding needed** in the long run
 ## Next steps
 
 - EU Commission publishes the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) delegated act
+- Put together a business case for the co-op
 - Draft the SCE bylaws – legal, tax and antitrust questions
 - Founding members: ≥3 legal entities, in ≥2 EEA countries
-  - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm have responded
+  - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm & others
 - Fundraising for the SCE's starting capital
+
+
+[comment]: # (||| data-auto-animate)
+
+## Next steps
+
+- EU Commission publishes the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) delegated act
+- Put together a business case for the co-op
+- Draft the SCE bylaws – legal, tax and antitrust questions
+- Founding members: ≥3 legal entities, in ≥2 EEA countries
+  - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm & others
+- Fundraising for the SCE's starting capital
+- A lot of talking!
 
 
 [comment]: # (!!! data-auto-animate)

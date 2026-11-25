@@ -82,7 +82,7 @@ For _manufacturers_ wishing to place their _products_ on the _European market_.
 
 ## Upstream implications
 
-
+We get _our own due diligence_ expectations, by implication, on _hundreds_ or _thousands_ of components
 
 
 [comment]: # (||| data-auto-animate)
@@ -211,7 +211,7 @@ A new legal category in the CRA ([Article 3](https://eur-lex.europa.eu/legal-con
 - …_systematically_ supporting Open Source intended for commercial use
 - …ensuring the viability of those projects
 
-Works well for a foundation with _tens or hundreds_ of projects
+Should be doable for _hundreds_ of projects, no?
 
 
 [comment]: # (!!! data-auto-animate)
@@ -225,12 +225,25 @@ Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN
 - …report actively exploited vulnerabilities and severe incidents (CSIRTs / ENISA)
 - …single point of contact for authorities, CSIRTs, manufacturers, etc.
 
+[comment]: # (||| data-auto-animate)
+
+## The Steward's obligations
+
+Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_24)):
+
+- …a cybersecurity policy
+- …cooperate with market surveillance authorities
+- …report actively exploited vulnerabilities and severe incidents (CSIRTs / ENISA)
+- …single point of contact for authorities, CSIRTs, manufacturers, etc.
+
+And the upstream implications!
+
 
 [comment]: # (!!! data-auto-animate)
 
 ## A Steward for CPAN is different
 
-- _Tens of thousands_ of projects, and a long tail of transitive dependencies
+- _Tens of thousands_ of projects, with a long tail of transitive dependencies
 - No existing organisation willing and able to be the Steward
 - A _laissez-faire_ tradition
 - A fiercely independent culture
@@ -252,14 +265,14 @@ Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN
 
 [comment]: # (!!! data-auto-animate)
 
-## A **community-owned** non-profit co-operative
+### A **community-owned** non-profit co-operative
 
 Owned by those who opt in:
 
 
 [comment]: # (||| data-auto-animate)
 
-## A **community-owned** non-profit co-operative
+### A **community-owned** non-profit co-operative
 
 Owned by those who opt in:
 
@@ -270,7 +283,7 @@ Owned by those who opt in:
 
 [comment]: # (!!! data-auto-animate)
 
-## A community-owned **non-profit** co-operative
+### A community-owned **non-profit** co-operative
 
 _Dugnad_ – helping your neighbours improve the commons
 
@@ -285,7 +298,7 @@ The General Assembly decides the disbursement formula
 
 [comment]: # (!!! data-auto-animate)
 
-## A community-owned non-profit **co-operative**
+### A community-owned non-profit **co-operative**
 
 Following the seven [Rochdale Principles](https://en.wikipedia.org/wiki/Rochdale_Principles):
 
@@ -300,7 +313,7 @@ Following the seven [Rochdale Principles](https://en.wikipedia.org/wiki/Rochdale
 
 [comment]: # (||| data-auto-animate)
 
-## A community-owned non-profit **co-operative**
+### A community-owned non-profit **co-operative**
 
 Following the seven [Rochdale Principles](https://en.wikipedia.org/wiki/Rochdale_Principles):
 
@@ -316,37 +329,6 @@ Set up as a European Cooperative Society ([Societas cooperativa Europaea (SCE)](
 
 
 [comment]: # (!!! data-auto-animate)
-
-## Voluntary Security Attestations (VSAs)
-
-
-[comment]: # (||| data-auto-animate)
-
-## Voluntary Security Attestations (VSAs)
-
-A claim **issued by the maintainer**, **signed by the Steward**
-
-
-[comment]: # (||| data-auto-animate)
-
-## Voluntary Security Attestations (VSAs)
-
-A claim **issued by the maintainer**, **signed by the Steward**
-
-- …about a project's viability and intended use in products
-
-
-[comment]: # (||| data-auto-animate)
-
-## Voluntary Security Attestations (VSAs)
-
-A claim **issued by the maintainer**, **signed by the Steward**
-
-- …about a project's viability and intended use in products
-- …covering specific releases, valid for a limited time
-
-
-[comment]: # (||| data-auto-animate)
 
 ## Voluntary Security Attestations (VSAs)
 
@@ -389,28 +371,7 @@ The CRA opens for this ([Recital (21)](https://eur-lex.europa.eu/legal-content/E
 
 ## For manufacturers
 
-
-[comment]: # (||| data-auto-animate)
-
-## For manufacturers
-
-Due diligence asks:
-
-
-[comment]: # (||| data-auto-animate)
-
-## For manufacturers
-
-Due diligence asks:
-
-- **Intended for commercial use?** – vulnerability handling, responsive maintainers, current metadata
-
-
-[comment]: # (||| data-auto-animate)
-
-## For manufacturers
-
-Due diligence asks:
+Due diligence questions:
 
 - **Intended for commercial use?** – vulnerability handling, responsive maintainers, current metadata
 - **Viable and sustained?** – governance, long-term commitments, funding options in use
@@ -420,7 +381,7 @@ Due diligence asks:
 
 ## For manufacturers
 
-Due diligence asks:
+Due diligence questions:
 
 - **Intended for commercial use?** – vulnerability handling, responsive maintainers, current metadata
 - **Viable and sustained?** – governance, long-term commitments, funding options in use
@@ -493,9 +454,10 @@ Goal: **no donations or public funding needed** in the long run
 ## Next steps
 
 - EU Commission publishes the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) delegated act
+- Put together a business case for the co-op
 - Draft the SCE bylaws – legal, tax and antitrust questions
 - Founding members: ≥3 legal entities, in ≥2 EEA countries
-  - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm have responded
+  - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm & more have responded
 - Fundraising for the SCE's starting capital
 
 
@@ -532,7 +494,6 @@ Salve J. Nilsen
 🐘 Mastodon — @sjn\@chaos.social
 
 🦆🦆
-
 
 
 

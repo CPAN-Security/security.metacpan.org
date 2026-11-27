@@ -38,13 +38,12 @@ venn-beta
         text want1["Fun"]
         text want2["Learn"]
         text want3["Show"]
+        text want4["Cool"]
     set MUST["I Must"]:20
         text must1["Contract"]
         text must2["Law"]
-        text must3["Boss"]
+        text must3["Job"]
     union MUST,WANT["I Care"]:4
-        text fs1["Help"]
-        text fs2["Give"]
     style MUST fill:skyblue
     style WANT fill:lightgreen
 ```

@@ -38,24 +38,40 @@ In many ecosystems, existing foundations may offer this help. But for Perl and C
 
 Here, Salve presents his solution – a non-profit community-owned cooperative: the OSS Ecosystem Steward.
 
+[comment]: # (||| data-auto-animate)
+
+## What is an OSS Ecosystem Steward, and can we have one?
+
+YAPC::Tokyo 2026
+
+Salve J. Nilsen
+
+(CPANSec, Oslo.pm)
+
+🐘 Mastodon — [@sjn\@chaos.social](https://chaos.social/@sjn)
+
+
+> ## (I Am Not A Lawyer)
+
+
 [comment]: # (!!! data-auto-animate)
 
 ## The concept, in three sentences
 
-1. A **community co-op**, owned by the people who look after our core projects, services and communities.
-1. Funded by **manufacturers buying attestations** from maintainers, to help them be secure & compliant, while sustaining the community.
-1. **Everyone retains full control**, and get the resources needed to both help with compliance, and more.
+1. A **community co-op**, owned by the people who look after our core projects, services and communities, set up to sustain the community.
+1. Funded by **manufacturers buying attestations** from maintainers, to help them be secure & compliant.
+1. **Everyone retains full control**, and get the resources needed to help with compliance, and more.
 
 
 [comment]: # (!!! data-auto-animate)
 
 ## EU Cyber Resilience Act
 
-### A new EU product law, in effect from December 11, 2027
+### A new EU product law, in effect from Dec 11, 2027
 
-Manufacturers are responsible for the security of their products, including _every_ component they depend on
+Manufacturers are responsible for the cybersecurity of their products, including _every_ component they depend on
 
-- …Open Source programming languages, libraries, frameworks, tooling, supply-chain
+- …Open Source programming languages, libraries, frameworks, tooling, etc.
 - …remote data processing solutions part of their products
 - …phone apps, using servers, using frameworks, using libraries, using tooling. Everything!
 
@@ -67,6 +83,8 @@ No transfer of liability – it stays with the manufacturer ([CRA FAQ 4.1.1](htt
 ## CE product mark
 
 For _manufacturers_ wishing to place their _products_ on the _European market_.
+
+ ![CE Mark](media/280px-Conformité_Européenne.png)
 
 - The CE mark works _recursively_
 - Open Source is not allowed to use the CE mark!
@@ -123,7 +141,7 @@ For _manufacturers_ wishing to place their _products_ on the _European market_.
 
 ## Upstream implications
 
-- Security updates available for 10 years ([Article 13(9)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#013.009))
+- Security updates available for additional 10 years ([Article 13(9)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#013.009))
 
 > **Software update services** that depend on Open Source need to **stay secure** and sustained for the same period.
 
@@ -141,7 +159,7 @@ For _manufacturers_ wishing to place their _products_ on the _European market_.
 
 - Correct and current metadata ([Article 64(4)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#064.004))
 
-> This includes any **metadata provided in an SBOM**, to be kept current with upstream projects (e.g. tracking changes in ownership, project name, version number schema, license, etc.)
+> This includes any **metadata provided in an SBOM**, to be kept current with upstream projects (e.g. tracking changes in ownership, project name, version numbers, license, etc.)
 
 
 [comment]: # (||| data-auto-animate)
@@ -162,52 +180,49 @@ For _manufacturers_ wishing to place their _products_ on the _European market_.
 
 [comment]: # (!!! data-auto-animate)
 
-## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
+## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice) for OSS
 
 
 [comment]: # (||| data-auto-animate)
 
-## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
+## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice) for OSS
 
 #### **Accept** – demonstrate the project is _intended for commercial use_
-- …and take on boring, tedious compliance work
+
+> - …and take on boring, tedious compliance work
 
 
 [comment]: # (||| data-auto-animate)
 
-## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
+## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice) for OSS
 
 #### **Accept** – demonstrate the project is _intended for commercial use_
-- …and take on boring, tedious compliance work
+
+> - …and take on boring, tedious compliance work
 
 #### **Decline** – and risk users being forced to switch away
-- …with security consequences for everyone
+
+> - …with security consequences for everyone
 
 
 [comment]: # (||| data-auto-animate)
 
-## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
-
-#### **Accept** – demonstrate the project is _intended for commercial use_
-- …and take on boring, tedious compliance work
+## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice) for OSS
 
 Our challenge:
 
-1. make **realistic and fair** to accept
+1. make **realistic and fair** to take on this work
 
 
 [comment]: # (||| data-auto-animate)
 
-## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
-
-#### **Accept** – demonstrate the project is _intended for commercial use_
-- …and take on boring, tedious compliance work
+## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice) for OSS
 
 Our challenge:
 
-1. make **realistic and fair** to accept
-1. make it viable and sustainable for the long term
-1. make it work without burdening manufacturers too much
+1. make **realistic and fair** to take on this work
+1. …make OSS viable and sustainable for the long term
+1. …increase security without burdening anyone too much
 
 
 [comment]: # (!!! data-auto-animate)
@@ -231,7 +246,7 @@ Ensure the projects they support…
 
 - …have a cybersecurity policy
 - …cooperate with market surveillance authorities
-- …report actively exploited vulnerabilities and severe incidents (CSIRTs / ENISA)
+- …report actively exploited vulnerabilities and severe incidents
 - …single point of contact for market surveillance authorities, CSIRTs, manufacturers, etc.
 
 [comment]: # (||| data-auto-animate)
@@ -244,7 +259,7 @@ Ensure the projects they support…
 
 - …have a cybersecurity policy
 - …cooperate with market surveillance authorities
-- …report actively exploited vulnerabilities and severe incidents (CSIRTs / ENISA)
+- …report actively exploited vulnerabilities and severe incidents
 - …single point of contact for market surveillance authorities, CSIRTs, manufacturers, etc.
 
 And help with the upstream implications!
@@ -254,7 +269,16 @@ And help with the upstream implications!
 
 ## The Steward's obligations
 
-Typically, this means the _hundreds_ of projects that the Steward has some control over.
+Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_24)):
+
+Ensure the projects they support…
+
+- …have a cybersecurity policy
+- …cooperate with market surveillance authorities
+- …report actively exploited vulnerabilities and severe incidents
+- …single point of contact for market surveillance authorities, CSIRTs, manufacturers, etc.
+
+Typically, this means helping _hundreds_ of projects that a Steward _Foundation_ is supporting.
 
 
 [comment]: # (!!! data-auto-animate)
@@ -263,7 +287,7 @@ Typically, this means the _hundreds_ of projects that the Steward has some contr
 
 - _Tens of thousands_ of projects, with a long tail of transitive dependencies
 - CPAN: No existing organisation willing and able to be the Steward
-- CPAN: A _laissez-faire_ tradition
+- CPAN: A _laissez-faire_ free market tradition
 - CPAN: A fiercely independent culture
 - CPAN: Anything could be in use! We don't know unless our users tell us.
 
@@ -274,13 +298,15 @@ Typically, this means the _hundreds_ of projects that the Steward has some contr
 
 ## Design criteria
 
-- Non-profit, community-owned, democratically governed
+- Help improve cybersecurity
+- Support projects, services and communities that are _used_
+- Support forgotten and "hidden" dependencies
 - Free to join, leave and rejoin
-- Minimum obligations – membership is the marker of viability
+- Everyone remain **fully in control** of their projects
+- Only necessary and relevant obligations
+- Membership is a clear marker of viability
+- Non-profit, community-owned, democratically governed
 - Operate as a business – not dependent on donations
-- Limits itself to projects, services and communities that are _used_
-- Supports also forgotten and "hidden" dependencies
-- While everyone remains **fully in control** of their projects
 
 
 [comment]: # (!!! data-auto-animate)
@@ -307,14 +333,12 @@ These become the _members_ of the co-op!
 
 ### A community-owned **non-profit** co-operative
 
-Some work is too boring to find volunteers for
+We retain the fun, but some work is too tedious for volunteers
 
-- Members are not hired, and get no wage.
+- Members are non-profit or volunteers; Not hired, and get no wage.
 - …they **receive donations**
 - …goal: 20% FTE (one weekday) per member
 - …surplus goes to members, non-members, or reinvestment
-
-The General Assembly decides the disbursement formula
 
 
 [comment]: # (!!! data-auto-animate)
@@ -353,38 +377,39 @@ Set up as a European Cooperative Society ([Societas cooperativa Europaea (SCE)](
 
 ## How is this funded?
 
-- Through helping manufacturers with the Open Source-relevant _due diligence_
-
+- Through helping manufacturers with the Open Source-relevant _due diligence_,
+- …by selling them _Voluntary Security Attestations_.
 
 
 [comment]: # (!!! data-auto-animate)
 
 ## Voluntary Security Attestations (VSAs)
 
-A claim **issued** by the maintainer, **signed** by the Steward, **used** as part of the manufacturer's _due diligence_
+A claim **issued** by the maintainer, **signed** by the Steward, **used** as part of the manufacturer's _due diligence_:
 
 - Is the project viable, and intended use in products?
-- Which specific releases, and for how long is the project supported?
-- Is the project metadata correct and complete?
 - Is the project sustained, and taken care of for the full duration of the manufacturer's support period?
+- Is the project metadata correct and complete?
+- Which specific releases, and for how long is the project supported?
 - Can the manufacturer show a receipt for their contribution to the project?
 
+The CRA opens for this ([Recital (21)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#rct_21), [Recital (117)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#rct_117), [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25))
 
 [comment]: # (||| data-auto-animate)
 
 ## Voluntary Security Attestations (VSAs)
 
-A claim **issued by the maintainer**, **signed by the Steward**
+A claim **issued** by the maintainer, **signed** by the Steward, **used** as part of the manufacturer's _due diligence_:
 
 - Is the project viable, and intended use in products?
-- Which specific releases, and for how long is the project supported?
-- Is the project metadata correct and complete?
 - Is the project sustained, and taken care of for the full duration of the manufacturer's support period?
+- Is the project metadata correct and complete?
+- Which specific releases, and for how long is the project supported?
 - Can the manufacturer show a receipt for their contribution to the project?
 
 The CRA opens for this ([Recital (21)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#rct_21), [Recital (117)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#rct_117), [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25))
 
-⚠️ **No delegated act published yet – this part is speculation**
+⚠️  **No delegated act published yet – this part is speculation**
 
 
 [comment]: # (!!! data-auto-animate)
@@ -402,84 +427,11 @@ The CRA opens for this ([Recital (21)](https://eur-lex.europa.eu/legal-content/E
 
 [comment]: # (!!! data-auto-animate)
 
-## For manufacturers
-
-Due diligence questions:
-
-- **Intended for commercial use?** – vulnerability handling, responsive maintainers, current metadata
-- **Viable and sustained?** – governance, long-term commitments, funding options in use
-
-
-[comment]: # (||| data-auto-animate)
-
-## For manufacturers
-
-Due diligence questions:
-
-- **Intended for commercial use?** – vulnerability handling, responsive maintainers, current metadata
-- **Viable and sustained?** – governance, long-term commitments, funding options in use
-
-Signed VSAs answer both – funded by the enrolment fee, sustained by the subscription
-
-
-[comment]: # (!!! data-auto-animate)
-
-## For the community
-
-Members receive **recurring donations**, per the disbursement formula
-
-At the General Assembly, members:
-
-- …propose disbursement formulas
-- …vote on which one to use
-- …elect the board
-
-
-[comment]: # (||| data-auto-animate)
-
-## For the community
-
-Members receive **recurring donations**, per the disbursement formula
-
-At the General Assembly, members:
-
-- …propose disbursement formulas
-- …vote on which one to use
-- …elect the board
-
-Leaving? Just change the Steward in your project's metadata
-
-
-[comment]: # (!!! data-auto-animate)
-
-## Membership criteria
-
-- Maintainer, service administrator or community organiser
-- Non-profit or volunteer basis
-- Project in use by a manufacturer, upstream of one, or serving the community
-- Meets the "light-touch" Steward obligations
-- Committed to long-term care, succession and sunset plans
-- Takes part in issuing VSAs
-
-
-[comment]: # (!!! data-auto-animate)
-
 ## Funding model
 
-1. **Public funding** – until established
+1. Possible **Public funding** – until self-sustained
 1. **Enrolment fees** – paid once by manufacturers
 1. **VSA subscriptions** – recurring
-
-
-[comment]: # (||| data-auto-animate)
-
-## Funding model
-
-1. **Public funding** – until established
-1. **Enrolment fees** – paid once by manufacturers
-1. **VSA subscriptions** – recurring
-
-Goal: **no donations or public funding needed** in the long run
 
 
 [comment]: # (!!! data-auto-animate)
@@ -487,24 +439,24 @@ Goal: **no donations or public funding needed** in the long run
 ## Next steps
 
 - EU Commission publishes the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) delegated act
-- Put together a business case for the co-op
-- Draft the SCE bylaws – legal, tax and antitrust questions
+- Put together a detailed business plan for the co-op
+- Draft the SCE bylaws – addressing legal, tax and antitrust concerns
+- Build consensus!
 - Founding members: ≥3 legal entities, in ≥2 EEA countries
-  - TPRF, Vienna.pm, Mongueurs de Perl, Oslo.pm & more have responded
+  - TPRF, Vienna.pm, Mongueurs de Perl, Frankfurt.pm & others
 - Fundraising for the SCE's starting capital
-- A lot of talking!
 
 
 [comment]: # (!!! data-auto-animate)
 
-## So, can we have one?
+## So, can we have an _OSS Ecosystem Steward_?
 
 **Yes** – if…
 
 - …the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) programme allows attestations to sustain projects
 - …≥3 Perl communities with legal entities join as founders
 - …we raise the starting capital
-- …maintainers choose to opt in
+- …at least a few maintainers choose to opt in
 
 
 [comment]: # (!!! data-auto-animate)
@@ -512,11 +464,10 @@ Goal: **no donations or public funding needed** in the long run
 ## How you can help
 
 - Read the proposal: [The OSS Ecosystem Steward](https://security.metacpan.org/docs/ecosystem-steward.html)
-- Send comments and concerns in TPRF Slack #cpan-steward channel
+- Share comments and concerns in TPRF Slack #cpan-steward channel
 - Does your Perl community have a legal entity? Become a founding member!
 
-
-Note:
+![Motivational Venn Diagram](media/motivation-venn-diagram-1.png)
 
 
 [comment]: # (!!!)

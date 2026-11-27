@@ -43,21 +43,21 @@ Here, Salve presents his solution – a non-profit community-owned cooperative: 
 ## The concept, in three sentences
 
 1. A **community co-op**, owned by the people who look after our core projects, services and communities.
-1. **Companies buy attestations** from maintainers, to help them be secure & compliant – and that money sustains the community.
-1. **Everyone retains full control**, and get the resources needed to both do compliance work and the rest.
+1. Funded by **manufacturers buying attestations** from maintainers, to help them be secure & compliant, while sustaining the community.
+1. **Everyone retains full control**, and get the resources needed to both help with compliance, and more.
 
 
 [comment]: # (!!! data-auto-animate)
 
 ## EU Cyber Resilience Act
 
-### December 11, 2027
+### A new EU product law, in effect from December 11, 2027
 
-Manufacturers are responsible for the security of _every_ component in their _products_
+Manufacturers are responsible for the security of their products, including _every_ component they depend on
 
-- …including the Open Source ones
-- …and the remote data processing solutions they rely on
-- …phone apps, servers, frameworks, libraries, everything!
+- …Open Source programming languages, libraries, frameworks, tooling, supply-chain
+- …remote data processing solutions part of their products
+- …phone apps, using servers, using frameworks, using libraries, using tooling. Everything!
 
 No transfer of liability – it stays with the manufacturer ([CRA FAQ 4.1.1](https://cra.orcwg.org/faq/official/faq_4-1-1/))
 
@@ -84,14 +84,8 @@ For _manufacturers_ wishing to place their _products_ on the _European market_.
 
 ## Upstream implications
 
-We get _our own due diligence_ expectations, by implication, on _hundreds_ or _thousands_ of components
-
-
-[comment]: # (||| data-auto-animate)
-
-## Upstream implications
-
 - No known exploitable vulnerabilities ([Annex I, Part I](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#d1e47-68-1))
+
 
 [comment]: # (||| data-auto-animate)
 
@@ -122,7 +116,7 @@ We get _our own due diligence_ expectations, by implication, on _hundreds_ or _t
 
 ## Upstream implications
 
-- Security updates available for 10 years ([Article 13(9)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#013.009))
+- Security updates available for additional 10 years ([Article 13(9)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#013.009))
 
 
 [comment]: # (||| data-auto-animate)
@@ -131,7 +125,7 @@ We get _our own due diligence_ expectations, by implication, on _hundreds_ or _t
 
 - Security updates available for 10 years ([Article 13(9)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#013.009))
 
-> **Software update services** that depend on Open Source need to **stay secure** and available for the same period.
+> **Software update services** that depend on Open Source need to **stay secure** and sustained for the same period.
 
 
 [comment]: # (||| data-auto-animate)
@@ -147,23 +141,23 @@ We get _our own due diligence_ expectations, by implication, on _hundreds_ or _t
 
 - Correct and current metadata ([Article 64(4)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#064.004))
 
-> This includes any **metadata provided in an SBOM**, which also must be kept current with upstream projects (e.g. tracking changes in ownership, project name, version number schema, license, etc.)
+> This includes any **metadata provided in an SBOM**, to be kept current with upstream projects (e.g. tracking changes in ownership, project name, version number schema, license, etc.)
 
 
 [comment]: # (||| data-auto-animate)
 
 ## Upstream implications
 
-- Fixes shared with upstream – someone has to receive them ([Article 13(6)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#013.006))
+- Fixes shared with upstream ([Article 13(6)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#013.006))
 
 
 [comment]: # (||| data-auto-animate)
 
 ## Upstream implications
 
-- Fixes shared with upstream – someone has to receive them ([Article 13(6)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#013.006))
+- Fixes shared with upstream ([Article 13(6)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#013.006))
 
-> Someone upstream **needs to be available to receive**, adopt and apply these fixes, ideally in a **timely manner**.
+> Someone upstream **needs to be available to receive**, adapt or apply these fixes, ideally in a **timely manner**.
 
 
 [comment]: # (!!! data-auto-animate)
@@ -197,10 +191,23 @@ We get _our own due diligence_ expectations, by implication, on _hundreds_ or _t
 #### **Accept** – demonstrate the project is _intended for commercial use_
 - …and take on boring, tedious compliance work
 
-#### **Decline** – and risk users being forced to switch away
-- …with security consequences for everyone
+Our challenge:
 
-Our challenge: make **realistic and fair** to accept
+1. make **realistic and fair** to accept
+
+
+[comment]: # (||| data-auto-animate)
+
+## A [Hobson's Choice](https://en.wikipedia.org/wiki/Hobson%27s_choice)
+
+#### **Accept** – demonstrate the project is _intended for commercial use_
+- …and take on boring, tedious compliance work
+
+Our challenge:
+
+1. make **realistic and fair** to accept
+1. make it viable and sustainable for the long term
+1. make it work without burdening manufacturers too much
 
 
 [comment]: # (!!! data-auto-animate)
@@ -213,8 +220,6 @@ A new legal category in the CRA ([Article 3](https://eur-lex.europa.eu/legal-con
 - …_systematically_ supporting Open Source intended for commercial use
 - …ensuring the viability of those projects
 
-Should be doable for _hundreds_ of projects, no?
-
 
 [comment]: # (!!! data-auto-animate)
 
@@ -222,10 +227,12 @@ Should be doable for _hundreds_ of projects, no?
 
 Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_24)):
 
-- …a cybersecurity policy
+Ensure the projects they support…
+
+- …have a cybersecurity policy
 - …cooperate with market surveillance authorities
 - …report actively exploited vulnerabilities and severe incidents (CSIRTs / ENISA)
-- …single point of contact for authorities, CSIRTs, manufacturers, etc.
+- …single point of contact for market surveillance authorities, CSIRTs, manufacturers, etc.
 
 [comment]: # (||| data-auto-animate)
 
@@ -233,24 +240,34 @@ Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN
 
 Light-touch obligations ([Article 24](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_24)):
 
-- …a cybersecurity policy
+Ensure the projects they support…
+
+- …have a cybersecurity policy
 - …cooperate with market surveillance authorities
 - …report actively exploited vulnerabilities and severe incidents (CSIRTs / ENISA)
-- …single point of contact for authorities, CSIRTs, manufacturers, etc.
+- …single point of contact for market surveillance authorities, CSIRTs, manufacturers, etc.
 
-And the upstream implications!
+And help with the upstream implications!
+
+
+[comment]: # (||| data-auto-animate)
+
+## The Steward's obligations
+
+Typically, this means the _hundreds_ of projects that the Steward has some control over.
 
 
 [comment]: # (!!! data-auto-animate)
 
-## A Steward for CPAN is different
+## A Steward for an ecosystem is different
 
 - _Tens of thousands_ of projects, with a long tail of transitive dependencies
-- No existing organisation willing and able to be the Steward
-- A _laissez-faire_ tradition
-- A fiercely independent culture
+- CPAN: No existing organisation willing and able to be the Steward
+- CPAN: A _laissez-faire_ tradition
+- CPAN: A fiercely independent culture
+- CPAN: Anything could be in use! We don't know unless our users tell us.
 
-**How do we introduce a Steward to an entire ecosystem _on the community's terms_?**
+**How do we introduce a Steward to an entire ecosystem _on these terms_?**
 
 
 [comment]: # (!!! data-auto-animate)
@@ -261,8 +278,9 @@ And the upstream implications!
 - Free to join, leave and rejoin
 - Minimum obligations – membership is the marker of viability
 - Operate as a business – not dependent on donations
-- Support the forgotten and "hidden" dependencies
-- Everyone remains **fully in control** of their projects
+- Limits itself to projects, services and communities that are _used_
+- Supports also forgotten and "hidden" dependencies
+- While everyone remains **fully in control** of their projects
 
 
 [comment]: # (!!! data-auto-animate)
@@ -282,18 +300,19 @@ Owned by those who opt in:
 - **Service administrators** – the infrastructure everyone relies on
 - **Community organisers** – where trust and skills are built
 
+These become the _members_ of the co-op!
+
 
 [comment]: # (!!! data-auto-animate)
 
 ### A community-owned **non-profit** co-operative
 
-_Dugnad_ – helping your neighbours improve the commons
-
 Some work is too boring to find volunteers for
 
-- Members are not hired, and get no wage
-- …they are **co-owners receiving donations** – Goal: 20% FTE (one weekday)
-- …and any surplus goes to members, non-members, or reinvestment
+- Members are not hired, and get no wage.
+- …they **receive donations**
+- …goal: 20% FTE (one weekday) per member
+- …surplus goes to members, non-members, or reinvestment
 
 The General Assembly decides the disbursement formula
 
@@ -332,13 +351,23 @@ Set up as a European Cooperative Society ([Societas cooperativa Europaea (SCE)](
 
 [comment]: # (!!! data-auto-animate)
 
+## How is this funded?
+
+- Through helping manufacturers with the Open Source-relevant _due diligence_
+
+
+
+[comment]: # (!!! data-auto-animate)
+
 ## Voluntary Security Attestations (VSAs)
 
-A claim **issued by the maintainer**, **signed by the Steward**
+A claim **issued** by the maintainer, **signed** by the Steward, **used** as part of the manufacturer's _due diligence_
 
-- …about a project's viability and intended use in products
-- …covering specific releases, valid for a limited time
-- …and a receipt for the manufacturer's contribution to the project
+- Is the project viable, and intended use in products?
+- Which specific releases, and for how long is the project supported?
+- Is the project metadata correct and complete?
+- Is the project sustained, and taken care of for the full duration of the manufacturer's support period?
+- Can the manufacturer show a receipt for their contribution to the project?
 
 
 [comment]: # (||| data-auto-animate)
@@ -347,9 +376,11 @@ A claim **issued by the maintainer**, **signed by the Steward**
 
 A claim **issued by the maintainer**, **signed by the Steward**
 
-- …about a project's viability and intended use in products
-- …covering specific releases, valid for a limited time
-- …and a receipt for the manufacturer's contribution to the project
+- Is the project viable, and intended use in products?
+- Which specific releases, and for how long is the project supported?
+- Is the project metadata correct and complete?
+- Is the project sustained, and taken care of for the full duration of the manufacturer's support period?
+- Can the manufacturer show a receipt for their contribution to the project?
 
 The CRA opens for this ([Recital (21)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#rct_21), [Recital (117)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#rct_117), [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25))
 

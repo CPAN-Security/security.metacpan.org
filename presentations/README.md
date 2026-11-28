@@ -24,7 +24,8 @@ This directory contains presentations relevant to CPANSec given at conferences a
 * German Perl Workshop 2026 — [What might a CPAN Steward organization look like?](https://act.yapc.eu/gpw2026/talk/8037) ([Slides](gpw2026-steward-proposal/), Video)
 * German Perl Workshop 2026 — An update on CPANSec (Lightning talk, ([Slides](gpw2026-cpansec-update/))
 * ORC WG "Due Diligence & Vulnerability Handling Task Force" meeting, 2026-05-07 – Due Diligence, Due Care, Reasonable Person, ([Slides, PDF](orcwg-due-diligence-due-care-reasonable-person-2025-05-07.pdf))
-* London Perl Workshop 2026 — [What is an OSS Ecosystem Steward, and can we have one?](https://act.yapc.eu/lpw2026/talk/8062) ([Slides](lpw2026-ecosystem-steward/))
+* London Perl Workshop 2026 — [What is an OSS Ecosystem Steward, and can we have one?](https://act.yapc.eu/lpw2026/talk/8062) ([Slides](lpw2026-ecosystem-steward/), Video)
+* YAPC::Tokyo 2026 — [What is an OSS Ecosystem Steward, and can we have one?](https://fortee.jp/yapc-tokyo-2026/proposal/71b322a4-14f5-42d9-bac6-18a9956019c4) ([Slides](yapctokyo2026-ecosystem-steward/), Video)
 
 ```mermaid
 ---
@@ -38,13 +39,12 @@ venn-beta
         text want1["Fun"]
         text want2["Learn"]
         text want3["Show"]
+        text want4["Cool"]
     set MUST["I Must"]:20
         text must1["Contract"]
         text must2["Law"]
-        text must3["Boss"]
+        text must3["Job"]
     union MUST,WANT["I Care"]:4
-        text fs1["Help"]
-        text fs2["Give"]
     style MUST fill:skyblue
     style WANT fill:lightgreen
 ```

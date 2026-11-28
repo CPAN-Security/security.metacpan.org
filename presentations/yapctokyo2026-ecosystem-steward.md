@@ -46,7 +46,7 @@ YAPC::Tokyo 2026
 
 Salve J. Nilsen
 
-(CPANSec, Oslo.pm)
+(Oslo.pm, CPANSec, April Task Force)
 
 🐘 Mastodon — [@sjn\@chaos.social](https://chaos.social/@sjn)
 
@@ -335,7 +335,7 @@ These become the _members_ of the co-op!
 
 We retain the fun, but some work is too tedious for volunteers
 
-- Members are non-profit or volunteers; Not hired, and get no wage.
+- Members are non-profit, volunteers; Not hired, and get no wage.
 - …they **receive donations**
 - …goal: 20% FTE (one weekday) per member
 - …surplus goes to members, non-members, or reinvestment
@@ -439,6 +439,7 @@ The CRA opens for this ([Recital (21)](https://eur-lex.europa.eu/legal-content/E
 ## Next steps
 
 - EU Commission publishes the [Article 25](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402847#art_25) delegated act
+- More work on legal implications (e.g. do maintainers count as non-profit entities?)
 - Put together a detailed business plan for the co-op
 - Draft the SCE bylaws – addressing legal, tax and antitrust concerns
 - Build consensus!
@@ -478,7 +479,7 @@ Salve J. Nilsen
 
 🐘 Mastodon — @sjn\@chaos.social
 
-🦆🦆
+🦆🦆🦆
 
 
 

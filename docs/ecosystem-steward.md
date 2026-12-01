@@ -20,9 +20,10 @@ mermaid: true
 
 ## The concept, in three sentences
 
-1. A maintainers' co-op, owned by the people who serve and look after a volunteer-based software ecosystem's projects, services, and communities.
-1. Companies buy attestations from it, showing that the projects they rely on are secure and compliant, and that money sustains the community.
-1. Maintainers, administrators and organisers retain full control, so they may continue doing what they enjoy, while now also receiving the resources necessary to do compliance work.
+
+1. A **community co-op**, owned by the people who look after our core projects, services and communities, set up to sustain the community.
+1. Funded by **manufacturers buying attestations** from maintainers, to help them be secure & compliant.
+1. **Everyone retains full control**, and get the resources needed to help with compliance, and more.
 
 
 ## Summary
@@ -61,18 +62,18 @@ This includes their remote data processing solutions – e.g. online services or
 
 ## The problem: Manufacturer obligations that reach upstream Open Source projects
 
-Many of the obligations falling on the manufacturer have implications for the Open Source communities in use. Some of the most relevant are:
+Many of the obligations falling on the manufacturer have implications for the Open Source communities in use. Some of the most relevant implications (and the manufacturers _due diligence_ questions that may uncover these) are:
 
-| Obligation on the manufacturer | Example implication for upstream Open Source |
-|---|---|
-| The product must have a support period that matches its expected use (e.g. 5 years). ([Article 13(8)]) | Any Open Source component used in the product, or in its remote data processing solutions, should be supported for the same period. |
-| Security updates must remain available for at least 10 years after being issued, or until the support period ends, whichever is longer. ([Article 13(9)]) | Software update services that depend on Open Source need to stay secure and available for the same period. |
-| The product must have no known exploitable vulnerabilities while it is on the EU market. ([Annex I, Part I] (2)(a)) | The product must be updatable for its entire support period, including with relevant updates from its Open Source components. |
-| Information supplied to authorities must be complete, correct and not misleading. ([Article 64(4)]) | This includes any metadata provided in an SBOM, which also must be kept current with upstream projects (e.g. tracking changes in ownership, project name, version number schema, license, etc.) |
-| Vulnerabilities and fixes found must be shared with the upstream maintainer. ([Article 13(6)]) | Someone upstream needs to be available to receive, adopt and apply these fixes, ideally in a timely manner. |
-| The manufacturer is responsible for the security of the _entire_ product. ([CRA FAQ 4.1.1], [CRA FAQ 4.3.6]) | There is no transfer of liability to the OSS Steward or maintainer, so the liability remains with the manufacturer, even for the Open Source components used in the product and in its remote data processing solutions, their transitive dependencies, and their metadata. |
-| The manufacturer must perform a cybersecurity risk assessment, and exercise _due diligence_ when integrating components. ([Article 13], [Article 14]) | Depending on the number of products and their risk profiles, due diligence may cover _hundreds_ or _thousands_ of Open Source components. It also covers the long-term security posture, viability and concerns around the governance of those components – for the entire support period. |
-| Market Surveillance Authorities may evaluate the product, and if corrective action is insufficient, require it to be withdrawn or recalled from the market, or issue fines. ([Article 52], [Article 54]) | If a vulnerability in a product is discovered and exploited before the manufacturer has its _ducks in a row_, this can quickly become expensive. |
+| Obligation on the manufacturer | Example implication for upstream Open Source | Due diligence questions |
+|---|---|---|
+| The product must have no known exploitable vulnerabilities while it is on the EU market. ([Annex I, Part I] (2)(a)) | The product must be updatable and have vulnerabilities addressed in a timely manner, including relevant updates to its Open Source components. | Do we depend on software that is likely to have vulnerabilities addressed? |
+| Vulnerabilities and fixes found must be shared with the upstream maintainer. ([Article 13(6)]) | Someone upstream needs to be available to receive, adopt or apply these fixes, ideally in a timely manner. | Are the dependencies we rely on, taken care of? |
+| The product must have a support period that matches its expected use (e.g. 5 years). ([Article 13(8)]) | Any Open Source component used in the product, or in its remote data processing solutions, need to be taken care of for the same period. | Are the dependencies we rely on likely to be taken care of for the duration of our required support period? |
+| Security updates must remain available for at least 10 years after being issued, or until the support period ends, whichever is longer. ([Article 13(9)]) | Software update services that depend on Open Source need to stay secure and available for the same period. | Are the OSS we rely on in our software update mechanism itself likely to be taken care of for as long as our product updates have to remain available? |
+| Information supplied to authorities must be complete, correct and not misleading. ([Article 64(4)]) | This includes any metadata provided in an SBOM, which also must be kept current with upstream projects (e.g. tracking changes in ownership, project name, version number schema, license, etc.) | Do we have a complete overview of what our product is made of, and that this information is kept complete and correct? |
+| The manufacturer is responsible for the security of the _entire_ product. ([CRA FAQ 4.1.1], [CRA FAQ 4.3.6]) | There is no transfer of liability to the OSS Steward or maintainer, so the liability remains with the manufacturer, even for the Open Source components used in the product and in its remote data processing solutions, their transitive dependencies, and their metadata. | Do the projects we rely on have the resources required to help us reduce our liability risks? |
+| The manufacturer must perform a cybersecurity risk assessment, and exercise _due diligence_ when integrating components. ([Article 13], [Article 14]) | Depending on the number of products and their risk profiles, due diligence may cover _hundreds_ or _thousands_ of Open Source components. It also covers the long-term security posture, viability and concerns around the governance of those components – for the entire support period. | Do the projects we rely on have a Steward organization that can help us reduce our due diligence burden? |
+| Market Surveillance Authorities may evaluate the product, and if corrective action is insufficient, require it to be withdrawn or recalled from the market, or issue fines. ([Article 52], [Article 54]) | If a vulnerability in a product is discovered and exploited before the manufacturer has its _ducks in a row_, this can quickly become expensive. | Have done what is necessary so we can easily pass an audit, on short notice? |
 
 The most important obligations and consequences are laid out in [Article 13], [Article 14], [Article 64], [Article 69], [Annex I, Part I], [Annex I, Part II], [Annex II], and [Annex VII].
 
@@ -116,18 +117,18 @@ Even if we limit ourselves to the few hundred projects most likely to be used di
 
 To make it worse, there are further complications for CPAN specifically:
 
-* **No existing candidate** – The greater CPAN ecosystem has no existing organisation that is willing, competent and able to take on the Steward role.
+* **No existing candidate** – The greater CPAN ecosystem has no existing organisation that is willing, competent and has the resources to take on the Steward role.
 * **A laissez-faire tradition** – The CPAN community has long operated in a _laissez-faire_ way, letting each individual decide for themselves whether to act or not. Any Steward must respect this.
-* **A fiercely independent culture** – Many maintainers look with scepticism at any centralising "authority", which has been acknowledged for decades with the Perl and Raku Foundation's "hands-off" and "servant leadership" philosophy for supporting the community. Succeeding in imposing even basic requirements like security policies or viability requirements on projects is therefore quite unrealistic, if this is to happen on a volunteer basis.
+* **A fiercely independent culture** – Many maintainers look with skepticism at any central "authority", which has been acknowledged for decades with the Perl and Raku Foundation's "hands-off" and "servant leadership" philosophy for supporting the community. Succeeding in imposing even basic requirements like security policies or viability requirements on projects is therefore quite unrealistic, since this work would happen on a volunteer basis.
 
-So instead of trying to fit the Steward's tasks onto existing governance structures, we ask a different question:
+So instead of trying to fit the Steward's tasks onto existing governance structures, let's ask a different question:
 
-**How do we introduce the Steward function to an entire ecosystem _on the community's terms_?**
+**How do we introduce the Steward function to an entire ecosystem _on the community's terms_, and make it both _realistic_ and _fair_?**
 
 
 ## Designing a Steward for an ecosystem on the community's terms
 
-Here, the answer is to _create an entirely new organisation_, designed from first principles for a global, laissez-faire, distributed and heterogeneous community of communities – like the Perl and CPAN ecosystem.
+Here, the proposal is to _create an entirely new organisation_, designed from first principles for a global, laissez-faire, distributed and heterogeneous community of volunteering communities – like the Perl and CPAN ecosystema – tasked with sustaining the projects in it's care and make them viable and secure.
 
 ### Guiding questions and values
 
@@ -154,7 +155,7 @@ From these questions, we arrive at the following criteria.
 1. **Operate without need for donations** and instead aim to create an _additional_ stable source of funding, suitable for OPEX budget line items of manufacturers wishing to remain compliant.
 1. **Be able to support others** internally, upstream and downstream of the ecosystem – including projects, services and communities we rely on, but that are easily forgotten or "hidden" in the dependencies.
 1. **Limit its scope** so it only applies to projects, services and communities that are _actually in use_ by manufacturers, or that otherwise offer a service benefiting the community.
-1. **Ensure member projects, services and communities remain fully self-owned and independent** so that members remain in control of their project.
+1. **Ensure member projects, services and communities remain fully self-owned self-governed and independent** so that members remain in control of their project.
 
 
 ## The proposal: A community-owned non-profit co-operative

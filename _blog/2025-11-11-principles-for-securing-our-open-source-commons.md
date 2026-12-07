@@ -3,7 +3,7 @@ layout: single
 published: true
 toc: true
 title: "18 reality checks for securing our open source commons infrastructure"
-date: 2026-02-15 17:15:00 +0000
+date: 2026-12-15 17:15:00 +0000
 collection: blog
 tags: authors guides cpan modules security "open source" cra steward "cyber resilience act" principles
 author: sjn

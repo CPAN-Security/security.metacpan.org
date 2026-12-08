@@ -2,13 +2,13 @@
 layout: single
 published: true
 toc: true
-title: "18 reality checks for securing our open source commons infrastructure"
+title: "15 reality checks for securing our open source commons infrastructure"
 date: 2026-12-15 17:15:00 +0000
 collection: blog
 tags: authors guides cpan modules security "open source" cra steward "cyber resilience act" principles
 author: sjn
 author_profile: true
-excerpt: "18 reality checks for interacting with the open source software projects – and people – you depend on, to help secure the digital commons you (and everyone) depends on"
+excerpt: "15 reality checks for interacting with the open source software projects – and people – you depend on, to help secure the digital commons you (and everyone) depends on"
 ---
 
 ## Unpaid volunteers have become critical for managing business risk. Why?
@@ -16,9 +16,9 @@ excerpt: "18 reality checks for interacting with the open source software projec
 {: .align-right style="max-width: 38%; margin: 0 0 1em 2em !important;"}
 > [!NOTE]
 > **Who is the intended audience?**
-> * Market authorities, Compliance officers, Regulators.
+> * Market surveillance authorities, Compliance officers, Regulators.
 > * CEO, CTO, CIO, CISO, other management.
-> * OSPO, Procurement, Legal staff.
+> * OSPO, Procurement and Legal staff.
 
 With the main body of the EU Cyber Resilience Act (CRA) coming into effect in December 2027, cybersecurity is expected to become an important requirement of all CE-marked products placed on the EU market.
 One of the first steps in preparing for the CRA, will relate to mapping out the software dependencies of these products, and ensure that each dependency is _taken care of appropriately_.
@@ -68,7 +68,7 @@ Either you take upon yourself the full cost of maintenance, or you share this co
 
 To help you navigate this, here are some useful "Free and Open Source community _reality checks_".
 
-## 18 _Reality checks_ about Open Source communities
+## 15 _Reality checks_ about Open Source communities
 
 ### 1. Most of everyone's digital infrastructure is in the digital commons
 
@@ -79,8 +79,6 @@ Take a moment to **let this fact sink in** so you completely realize the implica
 * You have externalized costs that shouldn't be externalized.
 * You are not alone in having these costs.
 * This digital infrastructure is still useful and valuable, even after assuming your share of the maintenance costs.
-
-
 
 
 ### 2. There is no unified Open Source community
@@ -141,7 +139,7 @@ This may require you to invest in fostering trust in these communities, so they 
 3. While this goes on, you retain the freedom to contribute and verify under the terms of their Open Source license.
 
 
-### 7. Open Source maintainers also have to live
+### 7. Open Source maintainers also have lives
 
 After work, family, sleep and recreation, there may not be much time left to work on Open Source.
 This may be different if the maintainer has the resources to set aside dedicated time, like working for an employer who is interested in the well-being of the project, or if the maintainer uses the project itself as recreation or a safe-space.
@@ -155,10 +153,8 @@ Usually, this isn't a problem, until someone feels it is.
 Do you feel the problem?
 
 Then it's your time to volunteer.
-Problems aren't fixed by bystanders.
+Problems aren't fixed by bystanders, freeloaders or parasites.
 
-
-### 9. Your dependency graph is your reliance graph
 
 {: .align-right style="max-width: 38%; margin: 0 0 1em 2em !important;"}
 > [!TIP]
@@ -168,8 +164,7 @@ Problems aren't fixed by bystanders.
 > * Dependencies may themselves have dependencies, and these again have their own dependencies, and so on.
 > When we follow these, we map out a _dependency graph_.
 
-
-### 10. Your Open Source Supply Chain is itself part of your dependency graph
+### 9. Your Open Source Supply Chain is _itself_ part of your dependency graph
 
 {: .align-right style="max-width: 38%; margin: 0 0 1em 2em !important;"}
 > [!TIP]
@@ -188,53 +183,61 @@ This may require efforts toward the adoption of technologies like PURL or other 
 More importantly, the success, availability and prevalence of these standards are term-setting for your expenses to become compliant.
 
 
-### 11. New regulations are already putting a disproportionate burden on Open Source ecosystems and communities
+### 10. New regulations are already putting a disproportionate burden on Open Source ecosystems and communities
 
 These communities are often central in setting the terms for what solutions may be considered "easy to adopt" by users, businesses and manufacturers in order for them to become compliant.
 This means there's a need for Open Source Software communities and ecosystems to be "first and earliest in class", on pain of manufacturers balkanizing the security landscape by "inventing their own wheels", or buying into third-party "solutions" that expose them to new forms of risk.
 Preventing this requires resources and attention that currently aren't available for the term-supplying OSS ecosystems and projects out there.
 
 
-### 12. Support isn't guaranteed, and neither is responsiveness
+### 11. Support isn't guaranteed, and neither is responsiveness
 
 Open Source maintainers most commonly share their projects for personal reasons, and not for commercial reasons.
 If commercial expectations are to be met, then the businesses requiring these need to ramp up their level of support of the projects themselves, or find other ways to get the required guarantees.
 
 
-### 13. Open Source projects thrive on goodwill and contributions, not assessments and analysis
+### 12. Open Source projects thrive on goodwill and contributions, not assessments and analysis
+
+An open source bystander looks at what happens and thinks "the details of this project does not concern me", and when it turns out it concerned them anyway, they might shrug and consider doing the minimum to avoid trouble.
+An open source freeloader does the same as a bystander, but
+An open source parasite does the same as a freeloader, but
 
 
 
-
-### 14. Open Source ROI is too high, and everyone knows it
+### 13. Open Source ROI is too high, and everyone knows it
 
 An article by Hoffmann, Nagle & Zhou, _The Value of Open Source Software_ (Harvard Business School Working Paper 24-038, January 2024), revealed that the projects they analyzed had an estimated investment of 4.15 Billion USD, and that this lead to an estimated value of 8.8 Trillion USD.
 While this isn't the same as putting a dollar into a machine and getting 2000 dollars back, it *is* closer to getting an average of 99.95% rebate on the software one is using to create this value.
-While this "rebate" exists by design (and a consequence of the OSS license language), this has led to public outcry regarding the risks coming from these projects not being supported in a sustainable manner.
-What you should ask is «How much less than a 99.95% rebate can my business live comfortably with?»
+While this "rebate" exists by design (and a consequence of the OSS license language), it has led to public outcry regarding the risks coming from these projects not being supported in a sustainable manner.
+The success of Open Source is clear, but with a "return on investment" of three order of magnitudes, we have to acknowledge that something is wrong. A 10x business is awesome, a 100x business a success story for the history books, but a 1000x business - there has to be something wrong here.
+Let's start asking ourselves, «How much less than a 99.95% rebate can _my_ business live comfortably with?»
 
 
-### 15. Open Source Security doesn't improve in a vacuum
+### 14. Open Source Security doesn't improve in a vacuum
 
 If your venture relies on an Open Source component's security, you are now a stakeholder in its project health, sustainability and continued capability to respond to discovered vulnerabilities and incidents.
 
 
-### 16. Many maintainers don't like the thought of receiving money for something they _enjoy_
+### 15. Many maintainers don't like the thought of receiving money for something they _enjoy_
 
+Receiving money quickly leads to questions like "What do I have to give for this money?"
+For those who give it, they tend to ask what they get for the funding they provide.
+This is problematic for several reasons;
 
+1. The donor has already received something valuable: the code, and the time that it took for the maintainers to write it.
+1. Many enjoy the break they can get from the transactional _business mindset_, when they write on their Open Source software. Why would they want to taint their _safe-space_ with the trappings of the corporate rat race they seek a break from?
+1. Quite a few maintainers have already reasonably well-paid work, and don't feel they need more money. Any additional income brings also additional bureaucracy, paperwork and obligations towards tax authorities and others. Why bother?
 
+With that said, there are _some_ tasks that are quite difficult - if not impossible - to find volunteers for. This may include tasks that among the typical volunteers may find tedious, boring or just _not fun_.
+Here, one may consider that there is room for _some_ funding, if not to help ensure that certain necessary tasks are done, so that we may leave the fun work to those who wish to volunteer for these.
 
-### 17. The median Open Source project size is 1 (one)
-
-
-
-### 18. Open Source is the best antidote against _cognitive debt_.
-
-https://www.media.mit.edu/publications/your-brain-on-chatgpt/
+### 16. 
 
 
 
 ## Summary
+
+
 
 
 ### Acknowledgements

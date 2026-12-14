@@ -41,3 +41,14 @@ bundler install
 ```
 bundler exec jekyll serve
 ```
+
+# Other notes
+
+Some templates include a string like this: `<!-- 7f9309c2 -->`.
+This is a debugging help. The number is an adler32 checksum of the path and filename, relative to the repository root.
+The `xrdadler32` tool can be found on Debian-based systems in the `xrootd-client` package.
+
+```bash
+echo -n _includes/page__date.html | xrdadler32
+# 7f9309c2 -
+```

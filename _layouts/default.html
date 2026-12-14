@@ -3,6 +3,7 @@
 {%- assign locale = page.locale | default: layout.locale | default: site.locale %}
 
 <!doctype html>
+<!-- 5d150868 -->
 {% include copyright.html %}
 <html lang="{{ locale | replace: '_', '-' | default: 'en' }}" class="no-js" dir="{{ page.direction | default: layout.direction | default: site.direction | default: 'ltr' }}">
   <head>

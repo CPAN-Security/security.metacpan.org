@@ -310,6 +310,10 @@ Visit [CVE Announcement List](https://lists.security.metacpan.org/cve-announce/)
 
 We may use a variety of LLM models, fuzzers, and other security analysis tools, as well as unsophisticated tools such as grep and awk.
 
+### Can I request that my modules be scanned?
+
+Yes.
+
 ### Can I opt out of having my modules analysed by CPANSec or the April Task Force?
 
 No.

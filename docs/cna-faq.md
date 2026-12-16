@@ -214,6 +214,13 @@ Anyone can.
 
 CPAN authors and maintainers are encouraged to.
 
+### Who should I credit the report to?
+
+When you receive a report, ask the person who submitted it who to credit the report to.
+Sometimes reporters wish to or need to remain anonymous.
+
+Reports from CPANSec members should be credited to "CPANSec" and not the individual member.
+
 ### You can't tell me what to do!
 
 That's true.

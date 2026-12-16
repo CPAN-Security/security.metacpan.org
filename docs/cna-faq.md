@@ -221,6 +221,18 @@ Sometimes reporters wish to or need to remain anonymous.
 
 Reports from CPANSec members should be credited to "CPANSec" and not the individual member.
 
+### This report looks like slop. Should I ignore it?
+
+If it looks like its written by AI tools, but isn't acknowledged, then ask the reporter about that.
+
+If the report is difficult to understand, then ask for clarification.
+
+If the report does not have a working proof of concept, ask for one.
+
+If the proof of concept is unclear, ask for a simpler one.
+
+If you reporter cannot give you a clear explanation of what the problem is, with a working proof-of-concept, then it is reasonable to reject it.
+
 ### You can't tell me what to do!
 
 That's true.

@@ -3,7 +3,7 @@ layout: single
 published: true
 toc: true
 title: "CPANSec CNA and CVE Frequently Asked Questions (FAQ)"
-date: 2026-06-21 12:00:00 +0000
+date: 2026-12-18 08:00:00 +0000
 tags: faq cna cve
 authors:
   - robrwo
@@ -184,6 +184,11 @@ CVEs are often published with mitigation advice or patches that you can apply.
 If the vulnerability is for a feature that you are not using, then it may not be relevant.
 If you choose not to upgrade because you are not using the vulnerable feature, take care to ensure that future versions of your software cannot use the vulnerable feature.
 
+### Why doesn't CPANSec assign severity scores to CVEs?
+
+CPAN modules may be used in different environments, running on different Perl versions and interacting with other Perl modules.
+It is difficult to assign a severity (CVSS) scores due to the complexity of this.
+
 ## Process and community concerns
 
 ### I've just received a vulnerability report. What do I do?
@@ -208,6 +213,25 @@ If you have not offered a bug bounty, then you don't have to pay them.
 Anyone can.
 
 CPAN authors and maintainers are encouraged to.
+
+### Who should I credit the report to?
+
+When you receive a report, ask the person who submitted it who to credit the report to.
+Sometimes reporters wish to or need to remain anonymous.
+
+Reports from CPANSec members should be credited to "CPANSec" and not the individual member.
+
+### This report looks like slop. Should I ignore it?
+
+If it looks like its written by AI tools, but isn't acknowledged, then ask the reporter about that.
+
+If the report is difficult to understand, then ask for clarification.
+
+If the report does not have a working proof of concept, ask for one.
+
+If the proof of concept is unclear, ask for a simpler one.
+
+If you reporter cannot give you a clear explanation of what the problem is, with a working proof-of-concept, then it is reasonable to reject it.
 
 ### You can't tell me what to do!
 
@@ -304,6 +328,10 @@ Visit [CVE Announcement List](https://lists.security.metacpan.org/cve-announce/)
 ### What tools does the April Task Force and CPANSec use?
 
 We may use a variety of LLM models, fuzzers, and other security analysis tools, as well as unsophisticated tools such as grep and awk.
+
+### Can I request that my modules be scanned?
+
+Yes.
 
 ### Can I opt out of having my modules analysed by CPANSec or the April Task Force?
 
